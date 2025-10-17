@@ -12,9 +12,7 @@ if status is-interactive
 
     alias n="nmcli"
     alias la="ls -la"
-    nvm use 20.8.0 --silent
-
-    zoxide init fish | source
+    starship init fish | source
 end
 set -x PATH $HOME/.cargo/bin $HOME/.local/bin/ $PATH
 fish_add_path /opt/android-sdk
